@@ -1,6 +1,6 @@
 import random
 
-yourip = input("Enter your choice(r/p/s/exit): ")
+yourip = input("Enter your choice(r=rock/p=paper/s=scissor/exit): ")
 
 while not(yourip == "exit"):
     computer = random.choice([-1, 0, 1])
@@ -28,4 +28,4 @@ while not(yourip == "exit"):
         else:
             print("Something went wrong!")
     
-    yourip = input("Enter your choice(r/p/s/exit): ")
+    yourip = input("Enter your choice(r=rock/p=paper/s=scissor/exit): ")
